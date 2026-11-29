@@ -816,6 +816,46 @@ footer a {
   }
 }
 
+/* Reviews */
+
+.review-card {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  padding: 1.25rem 1.35rem;
+}
+
+.review-card blockquote {
+  margin: 0.6rem 0 0;
+}
+
+.review-card blockquote p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+
+.review-more {
+  margin: 1.5rem 0 0;
+}
+
+.review-more a {
+  color: var(--ink);
+  font-weight: 600;
+  text-underline-offset: 0.15em;
+}
+
+.doc .review-quote {
+  margin: 0 0 0.9rem;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  border-left: 4px solid var(--gold);
+}
+
+.doc .review-quote p {
+  margin: 0;
+}
+
 /* FAQ */
 
 .faq-list {
