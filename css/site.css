@@ -75,14 +75,19 @@ main {
 
 .page-doc header .download-free {
   flex-shrink: 0;
-  font-size: 0.9375rem;
-  font-weight: 600;
+  align-self: center;
+  display: inline-block;
+  background: var(--ink);
   color: var(--felt-dark);
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
   text-decoration: none;
 }
 
 .page-doc header .download-free:hover {
-  text-decoration: underline;
+  opacity: 0.9;
 }
 
 .page-home main {
