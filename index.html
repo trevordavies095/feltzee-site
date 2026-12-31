@@ -65,7 +65,8 @@
           "https://feltzee.app/assets/screenshots/iphone-1-play.png",
           "https://feltzee.app/assets/screenshots/iphone-2-mode-menu.png",
           "https://feltzee.app/assets/screenshots/iphone-3-game-over.png",
-          "https://feltzee.app/assets/screenshots/iphone-4-settings.png"
+          "https://feltzee.app/assets/screenshots/iphone-4-settings.png",
+          "https://feltzee.app/assets/screenshots/iphone-5-weekly-cup.png"
         ]
       }
     </script>
@@ -144,6 +145,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. Solo play means chasing your own best score across the 13 boxes. Feltzee is built for it: it saves your game mid-turn, tracks a Today's Dice streak, and offers optional Game Center leaderboards."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the Feltzee Weekly Cup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each week, your best 5 Today's Dice scores add up to your Cup total, and first place wins the trophy. A new Cup starts with Monday's puzzle, and a missed day won't end it. It's free, and you need Game Center turned on in Feltzee to enter."
             }
           },
           {
@@ -385,12 +394,12 @@
               <p>One roll. Fill a box.</p>
             </div>
           </div>
-          <div class="cup" id="weekly-cup">
+          <section class="cup" id="weekly-cup" aria-labelledby="cup-title">
             <div>
               <p class="section-kicker">New: Weekly Cup</p>
-              <h3 class="section-title">
+              <h2 class="section-title" id="cup-title">
                 Play Today's Dice. Win the week.
-              </h3>
+              </h2>
               <p class="section-lede">
                 Your best 5 Today's Dice scores of the week add up to your Cup
                 total. First place wins the trophy.
@@ -415,7 +424,7 @@
                 alt="Feltzee's Weekly Cup leaderboard: your total of 1,055 with 4 of 5 days counted, in third place"
               />
             </picture>
-          </div>
+          </section>
         </div>
       </section>
 
@@ -695,6 +704,18 @@
                   optional Game Center leaderboards.
                 </p>
                 <p><a href="/guides/play-yahtzee-by-yourself/">Learn more: Playing Solo →</a></p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary>What is the Feltzee Weekly Cup?</summary>
+              <div class="faq-a">
+                <p>
+                  Each week, your best 5 Today's Dice scores add up to your Cup
+                  total, and first place wins the trophy. A new Cup starts with
+                  Monday's puzzle, and a missed day won't end it. It's free, and
+                  you need Game Center turned on in Feltzee to enter.
+                </p>
+                <p><a href="#weekly-cup">Learn more: The Weekly Cup →</a></p>
               </div>
             </details>
             <details class="faq-item">
