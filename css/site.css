@@ -681,6 +681,40 @@ footer a {
   }
 }
 
+/* Weekly Cup */
+
+.cup {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
+  gap: 3rem;
+  align-items: center;
+  margin-top: 4rem;
+}
+
+.cup img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1.4rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+}
+
+.cup .feature-list {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 52rem) {
+  .cup {
+    grid-template-columns: 1fr;
+  }
+
+  .cup picture {
+    width: 100%;
+    max-width: 19rem;
+    margin-inline: auto;
+  }
+}
+
 /* How it works */
 
 .steps {
